@@ -2,9 +2,9 @@
 
 ## Introduzione
 
-Grazie per avermi concesso del tempo per l’intervista. Questa intervista mi aiuterà a sviluppare un progetto per il corso di Interazione Uomo-Macchina presso la facoltà di Informatica dell’Università degli studi di Bari Aldo Moro.
+Grazie per avermi concesso del tempo per l’intervista. Questa intervista mi aiuterà a sviluppare un progetto per il corso di Interazione Uomo-Macchina presso la facoltà di Informatica dell’Università degli Studi di Bari Aldo Moro.
 
-Annoterò ciò che mi rispondi ma non il tuo nome: tutte le risposte manterranno l’anonimato.
+Annoterò ciò che mi risponderà ma non il suo nome: tutte le risposte manterranno l’anonimato.
 
 L’intervista ha una durata massima di 30 minuti.
 C’è qualche domanda prima di iniziare?
@@ -30,7 +30,7 @@ Ora passiamo al suo rapporto con la tecnologia.
 * Che esperienze ha avuto nella ricerca di informazioni e nell’organizzazione di viaggi, specialmente in gruppo? Può spiegare?
 * **[Se ha specificato che lavora o studia]** Al lavoro/per lo studio quanto usa il computer? Quali strumenti usa principalmente? Com’è l’esperienza di utilizzo di questi strumenti?
 * Quando usa gli strumenti, per lavoro o per piacere, quali sono le esperienze che ritiene importanti? *(Capire su cosa concentrarsi maggiormente)*
-* Su una scala da 1 a 5 quanto si ritiene pratico ad utilizzare gli strumenti che ha elencato precedentemente?
+* Su una scala da 1 a 5 quanto si ritiene pratico nell'utilizzare gli strumenti che ha elencato precedentemente?
 
 2. Introduzione progetto
 
@@ -39,7 +39,7 @@ Io ed il mio gruppo stiamo sviluppando un’applicazione per l’organizzazione 
 3. Domande sulla piattaforma
 
 * Conosce/ha mai utilizzato strumenti simili?
-  * **[Se SÌ]** Potreste nominarne alcuni?
+  * **[Se SÌ]** Potrebbe nominarne alcuni?
   * **[Se SÌ]** Cosa le piace di questi strumenti?
   * **[Se SÌ]** Cosa invece non le piace?
 * Cosa ritiene indispensabile all’interno di un sistema del genere?
@@ -53,7 +53,7 @@ Io ed il mio gruppo stiamo sviluppando un’applicazione per l’organizzazione 
 * Pensa che le piacerebbe usare uno strumento come quello che vogliamo creare?
   * **[Se SÌ]** Quale sarebbe la sua attività principale?
 * Cosa ritiene importante affinché uno strumento del genere sia davvero comodo e facile da usare?
-* Farebbe affidamento ad un sistema del genere per organizzare interamente il vostro viaggio, senza passare da un’agenzia o altri esterni?
+* Farebbe affidamento ad un sistema del genere per organizzare interamente un viaggio di gruppo, senza passare da un’agenzia o altri esterni?
 
 ---
 
